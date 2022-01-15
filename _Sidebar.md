@@ -1,7 +1,8 @@
+* [[Home]]
+
 **Part I**
 
 * [[workflow]]
-* [[Home]]
 
 **Part II**
 
