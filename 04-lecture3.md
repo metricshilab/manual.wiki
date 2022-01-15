@@ -216,7 +216,10 @@ boot_test = function(Y, boot_Rep){
 ```
 
 A key point for bootstrap test is that the null hypothesis must be imposed no matter the hypothesized parameter is true value or not. Therefore the bootstrap t-statistic is
-$$T^*_n = \frac{\bar{X^*} - \bar{X}} { s^{*} / \sqrt{  n } }.$$ That is, the bootstrap t-statistic is centered at $\bar{X}$, the sample mean of $F_n$, rather than $\theta$, the population mean of $F$. This is because in the bootstrap world the ``true'' distribution is $F_n$. If we wrongly center the bootstrap t-statistic at $\theta$, then the test will have no power when the null hypothesis is false.
+$$
+T^{*}_n = \frac{\bar{X^*} - \bar{X}} { s^{*} / \sqrt{  n } }.
+$$
+That is, the bootstrap t-statistic is centered at $\bar{X}$, the sample mean of $F_n$, rather than $\theta$, the population mean of $F$. This is because in the bootstrap world the ``true'' distribution is $F_n$. If we wrongly center the bootstrap t-statistic at $\theta$, then the test will have no power when the null hypothesis is false.
 
 The following chuck of code report the rejection probability from three decision rules.
 
