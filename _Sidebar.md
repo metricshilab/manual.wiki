@@ -1,10 +1,16 @@
 * [[Home]]
+* [[requirement]]
 
-**Part I**
+**Skills**
 
 * [[workflow]]
+* [[sci-writing]]
+* [[computing]]
+* [[deployment]]
 
-**Part II**
+**Tools**
 
-* [[lecture3]]
+* [[markdown]]
+* [[latex]]
 * [[Git]]
+* [[lecture3]]
